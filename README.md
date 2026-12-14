@@ -27,7 +27,7 @@ Doble clic en `run_windows.bat`: crea el entorno virtual con Python 3.12, instal
 ### Manual (cualquier sistema)
 
 ```bash
-git clone https://github.com/<tu-usuario>/stem-studio.git
+git clone https://github.com/josemanuel/stem-studio.git
 cd stem-studio
 py -3.12 -m venv venv            # Windows;  en Linux/macOS: python3.12 -m venv venv
 venv\Scripts\activate            # Linux/macOS: source venv/bin/activate
