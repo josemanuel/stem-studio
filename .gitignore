@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+build/
+dist/
+*.spec
+
+# Salidas y modelos
+Separated/
+separated/
+models/
+*.ckpt
+*.onnx
+*.pth
+*.wav
+*.flac
+*.mp3
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ruff_cache/

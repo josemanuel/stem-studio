@@ -1,0 +1,8 @@
+# Stem Studio - dependencias (NVIDIA / CUDA). Python 3.10-3.12 recomendado.
+audio-separator[gpu]>=0.49
+audioread
+pedalboard
+sounddevice
+soundfile
+scipy
+numpy

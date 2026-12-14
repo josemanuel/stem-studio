@@ -1,0 +1,11 @@
+# Stem Studio - dependencias (versión CPU). Python 3.10-3.12 recomendado.
+audio-separator[cpu]>=0.49
+# audio-separator las importa pero no siempre las instala:
+audioread
+onnxruntime
+# Mezclador y VST3:
+pedalboard
+sounddevice
+soundfile
+scipy
+numpy
